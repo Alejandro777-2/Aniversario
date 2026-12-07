@@ -1,0 +1,22 @@
+{
+  "name": "un-ano-contigo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "thumbs": "node scripts/collage-thumbs.mjs",
+    "covers": "node scripts/fetch-covers.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "sharp": "^0.34.4",
+    "vite": "^8.4.0"
+  }
+}

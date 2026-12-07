@@ -1,0 +1,57 @@
+:root {
+  --bg: #efe6d3;
+  --dot: #ddd0b4;
+  --paper: #faf4e7;
+  --paper-edge: #e6dcc5;
+  --ink: #1b1a16;
+  --muted: #6c6552;
+  --accent: #9e1f2e;
+  --accent-2: #d7a62f;
+  --tape: rgba(215, 166, 47, 0.78);
+  --film: #1b1a16;
+  --shadow: 0 1px 2px rgba(40, 32, 18, 0.16), 0 12px 26px -10px rgba(40, 32, 18, 0.3);
+  --photo-a: #d8ccb2;
+  --photo-b: #c6b997;
+  --font-title: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --font-label: 'Space Grotesk', ui-monospace, 'Segoe UI', sans-serif;
+  /* Título de portada: Fraunces recta, peso 600, eje SOFT abierto (menos compresión). Sin cursiva. */
+  --title-weight: 600;
+  --title-settings: 'opsz' 144, 'SOFT' 100;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #15120c;
+    --dot: #231e14;
+    --paper: #221d14;
+    --paper-edge: #342c1f;
+    --ink: #f2ead9;
+    --muted: #b0a68d;
+    --accent: #e4636f;
+    --accent-2: #e7c45b;
+    --tape: rgba(224, 189, 84, 0.52);
+    --film: #0c0a07;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 14px 28px -10px rgba(0, 0, 0, 0.65);
+    --photo-a: #2b2518;
+    --photo-b: #38301f;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #15120c;
+  --dot: #231e14;
+  --paper: #221d14;
+  --paper-edge: #342c1f;
+  --ink: #f2ead9;
+  --muted: #b0a68d;
+  --accent: #e4636f;
+  --accent-2: #e7c45b;
+  --tape: rgba(224, 189, 84, 0.52);
+  --film: #0c0a07;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 14px 28px -10px rgba(0, 0, 0, 0.65);
+  --photo-a: #2b2518;
+  --photo-b: #38301f;
+  color-scheme: dark;
+}
